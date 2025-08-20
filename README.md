@@ -54,9 +54,5 @@ x: 320   y: 240
 - **Render Props** pattern
 - Event handling (`mousemove`)
 
-## 🖼️ Preview
-(Add a screenshot or gif of your app here if you want!)
-
 ## 📜 License
 This project is open source and available under the [MIT License](LICENSE).
-
