@@ -1,4 +1,4 @@
-# 🖱️ Point Mouse Project
+# 🖱️ Point Mouse Display
 
 A simple React application that demonstrates how to track and display the mouse position using the **render props pattern**.
 
@@ -20,8 +20,8 @@ src/
 ## 🛠️ Installation & Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/point-mouse-project.git
-   cd point-mouse-project
+   git clone https://github.com/your-username/point-mouse-display.git
+   cd point-mouse-display
    ```
 
 2. Install dependencies:
